@@ -1,0 +1,8 @@
+src/pas/pokemon/rewards/CustomRewardFunction.java
+src/pas/pokemon/senses/CustomSensorArray.java
+src/pas/pokemon/agents/PolicyAgent.java
+AggroAgent.java
+Train.java
+ParallelTrain.java
+src/pas/pokemon/utils/Plotter.java
+BattleCreatorExclude.java
